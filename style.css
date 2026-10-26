@@ -16,8 +16,27 @@ a{text-decoration:none;color:inherit}
 .nav-links a:after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:2px;background:var(--primary);transition:.25s}
 .nav-links a:hover:after{width:100%}
 .menu-toggle{display:none;border:0;background:none;font-size:26px}
-.hero{overflow:hidden;background:linear-gradient(135deg,#fff 0%,#fff7f5 52%,#f4e9ec 100%);padding:85px 0 90px}
-.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:70px;align-items:center}
+.hero{overflow:hidden;background:linear-gradient(135deg,#fff 0%,#fff7f5 52%,#f4e9ec 100%);padding:24px 0 48px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"image copy";gap:48px;align-items:start}
+.hero-copy{grid-area:copy}
+.hero-card{grid-area:image}
+.hero-copy .hero-catalog-heading{font-size:clamp(30px,3.2vw,40px);line-height:1.1;letter-spacing:-1.4px;max-width:none}
+.hero-copy .hero-catalog-intro{margin:14px 0 22px;font-size:15px}
+.hero-card{min-height:0}
+.hero-slideshow{max-width:520px;margin-left:auto}
+.hero-card .hero-slideshow .slide img{width:100%;height:390px;object-fit:cover}
+.hero-catalogue{margin-top:28px}
+.ophthalmic-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ophthalmic-category{padding:14px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.ophthalmic-category h3{font-size:14px;line-height:1.3;margin-bottom:7px}
+.ophthalmic-category ul{padding-left:18px;color:var(--muted);font-size:12px;line-height:1.55}
+.verification-note,.category-note{color:var(--muted);font-size:11px}
+.category-note{line-height:1.5}
+.ophthalmic-enquiries{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:18px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.ophthalmic-enquiries h3{font-size:16px;line-height:1.3}
+.ophthalmic-enquiries p{margin:5px 0 0;color:var(--muted);font-size:12px}
+.ophthalmic-enquiries .btn{justify-self:start}
+.hero-copy .hero-actions{margin-top:18px}
 .eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--primary);display:inline-block;margin-bottom:15px}
 h1{font-size:clamp(42px,5.3vw,68px);line-height:1.05;letter-spacing:-2.5px;max-width:700px}
 h1 span{color:var(--primary)}
@@ -31,7 +50,7 @@ h1 span{color:var(--primary)}
 .trust-row{display:flex;gap:38px;margin-top:48px}
 .trust-row div{display:flex;flex-direction:column}
 .trust-row b{font-size:17px}.trust-row span{font-size:12px;color:var(--muted)}
-.hero-card{position:relative;display:flex;justify-content:center;align-items:center;min-height:510px}
+.hero-card{position:relative;display:flex;justify-content:center;align-items:flex-start;min-height:0}
 .hero-card img{width:min(100%,470px);height:500px;object-fit:cover;border-radius:24px;box-shadow:0 30px 70px rgba(63,28,39,.18);transform:rotate(1.5deg);position:relative}
 .glow{position:absolute;width:420px;height:420px;background:#e9b8c5;border-radius:50%;filter:blur(5px);opacity:.38}
 .image-caption{position:absolute;bottom:8px;background:rgba(255,255,255,.9);padding:8px 14px;border-radius:999px;font-size:11px;color:var(--muted);box-shadow:0 8px 20px #0001}
@@ -490,13 +509,14 @@ footer{background:#121b26;color:#8e9aa7;padding:25px 0;font-size:11px}
 @media(max-width:800px){
   .nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}
   .nav-links.open{display:flex}.menu-toggle{display:block}
-  .hero{padding:55px 0}.hero-grid,.product-layout,.about-grid,.indications{grid-template-columns:1fr;gap:40px}
-  .hero-card{min-height:auto}.hero-card img{height:390px}.feature-grid{grid-template-columns:1fr}.feature{border-right:0;border-bottom:1px solid #ffffff2b}
+  .hero{padding:24px 0 40px}.hero-grid{grid-template-columns:1fr;grid-template-areas:"image" "copy";gap:24px}.product-layout,.about-grid,.indications{grid-template-columns:1fr;gap:24px}
+  .hero-card{min-height:auto}.hero-slideshow{margin:0 auto}.hero-card .hero-slideshow .slide img{height:360px}.ophthalmic-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ophthalmic-enquiries{align-items:flex-start;flex-direction:column}.feature-grid{grid-template-columns:1fr}.feature{border-right:0;border-bottom:1px solid #ffffff2b}
   .product-visual{height:460px}.section{padding:75px 0}.section-heading{margin-bottom:40px}
   .indications{gap:25px}.contact-box{padding:38px 28px;flex-direction:column;align-items:flex-start}.footer-inner{flex-direction:column}
 }
 @media(max-width:480px){
   h1{letter-spacing:-1.5px}.trust-row{gap:20px}.ingredient-grid{grid-template-columns:1fr}.hero-card img{height:330px}
+  .ophthalmic-category-grid{grid-template-columns:1fr}.hero-card .hero-slideshow .slide img{height:300px}
   .product-visual{height:390px}
  .floating-whatsapp {
                 width: 50px;
