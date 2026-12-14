@@ -2,14 +2,14 @@
   {
     "id": "Tears",
     "category": "Tears substitute",
-    "image": "assets/tears_1.png",
+    "image": "assets/tears_1.jpeg",
     "name": "Tears substitute",
     "subtitle": "Eye Drops",
     "title": "Tears substitute",
     "description": "This category comprises artificial tear formulations engineered to replicate natural tear fluid, restore moisture to the ocular surface, and stabilize the tear film. These drops provide soothing relief from dry eye syndrome, burning, fatigue, and irritation caused by environmental stressors, contact lens wear, or digital screen exposure.",
     "ingredients": [
       "Carboxymethylcellulose Sodium",
-      "Sodium Hyaluronate (0.1%",
+      "Sodium Hyaluronate (0.1%)",
       "Polyethylene Glycol",
       "Propylene Glycol"
     ],
@@ -53,7 +53,7 @@
    {
     "id": "Tears",
     "category": "Tears substitute",
-    "image": "assets/tears_4.png",
+    "image": "assets/tears_4.jpeg",
     "name": "Tears substitute",
     "subtitle": "Eye Drops",
     "title": "Tears substitute",
